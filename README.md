@@ -1,16 +1,18 @@
-## Hi there 👋
+# GAOJIYI
 
-<!--
-**GAOJIYI/GAOJIYI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+在游戏行业做私域运营，也在持续记录游戏运营、商业化、私域相关的思考。
 
-Here are some ideas to get you started:
+## 每日一个为什么
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> 每天一个好问题，打开一种新思路。
+
+一个思维素材库：用真实案例拆解游戏运营 / 商业化 / 私域背后的逻辑，每期配一组自测题。
+
+- 在线阅读：<https://gaojiyi.github.io/QOTD/>
+- 项目源码：<https://github.com/GAOJIYI/QOTD>
+
+## 这个账号上的仓库
+
+| 仓库 | 说明 |
+| --- | --- |
+| [QOTD](https://github.com/GAOJIYI/QOTD) | 《每日一个为什么》专栏站点，原生 HTML / CSS / JS，无构建 |
